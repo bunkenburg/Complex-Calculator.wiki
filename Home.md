@@ -30,9 +30,8 @@ I'd be grateful if you'd email me with any other problems.
 
 The program has four modes, the calculating mode, the z -> f(z) mode, the z -> |f(z)| mode, and the x -> f(x) mode. The mode may be selected from the menu bar of the calculator. When the program starts up, it is in calculating mode.
 
-![modes](https://github.com/bunkenburg/Complex-Calculator/blob/master/README.md "four modes")
+![modes menu](https://raw.githubusercontent.com/bunkenburg/Complex-Calculator/master/wiki/modes.png)
 
-![modes menu](modes.jpg)
 
 ### calculating mode
 
