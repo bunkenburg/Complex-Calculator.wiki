@@ -32,6 +32,8 @@ The program has four modes, the calculating mode, the z -> f(z) mode, the z -> |
 
 ![modes](https://github.com/bunkenburg/Complex-Calculator/blob/master/README.md "four modes")
 
+![modes menu](modes.jpg)
+
 ### calculating mode
 
 In calculating mode, the program implements the usual function of a desktop calculator. Complex numbers may be entered geometrically or symbolically, and results are displayed geometrically and symbolically.
