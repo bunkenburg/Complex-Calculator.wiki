@@ -36,7 +36,8 @@ The program has four modes:
 
 The mode may be selected from the menu bar of the calculator. When the program starts up, it is in calculating mode.
 
-![modes](https://github.com/bunkenburg/Complex-Calculator/blob/master/README.md "four modes")
+![modes menu](https://raw.githubusercontent.com/bunkenburg/Complex-Calculator/master/wiki/modes.png)
+
 
 ### calculating mode
 
