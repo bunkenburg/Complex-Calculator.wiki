@@ -34,7 +34,7 @@ The program has four modes:
 3. z -> |f(z)| mode
 4. x -> Re(f(x)) mode.
 
-The mode may be selected from the menu bar of the calculator. When the program starts up, it is in calculating mode.
+The mode may be selected from the menu bar of the calculator. When the program first starts up, it is in calculating mode.
 
 ![modes menu](https://raw.githubusercontent.com/bunkenburg/Complex-Calculator/master/wiki/modes.png)
 
@@ -45,7 +45,12 @@ In calculating mode, the program implements the usual functions of a desktop cal
 
 In this mode, there are two windows: the calculator itself and the _Complex numbers_. The calculator may be used to enter numbers, operators, and functions in reasonably standard mathematical notation. When = is entered, the expression on the display is evaluated and the result is displayed both on the calculator and as a point on the calculation world. Numbers may also be entered geometrically, by clicking on the calculation world. The Calculation World may be presented as a plane or as a sphere. In either case, the world may be shifted or rotated by selecting _hand_ from the toolbar at the top of the _Complex numbers_ window and then dragging on the window. The effects of moving are undone by clicking the reset icon that looks like a target. Select the pen to enter more numbers geometrically. The button "Clear" (looks like a whitewash brush) erases previously marked numbers.
 
-The operators and functions on the calculator are mainly standard. The ! is the factorial function. It applies only to small natural numbers, and follows the number, e.g.: 5! = 120. "del" is the delete button, and "C" clears the whole display. conj(z) is the complex conjugate of z. opp(z) is the number opposite z on the sphere. Re(z) and Im(z) are the real and imaginary parts of z. Exponentiation is written by infix ^: e.g. 3^2 = 3*3 = 9. mod(z) and arg(z) are the modulus and the argument (the angle) of z. When applying functions, the brackets don't always have to be written: sin z = sin(z). Function application binds stronger than the operators.
+The operators and functions on the calculator are mainly standard. The ! is the factorial function. It applies only to small natural numbers, and follows the number, e.g.: 5! = 120. The delete button has label "del", and "C" clears the whole display. The complex conjugate of z is conj(z). The number opposite to z on the sphere is opp(z). Re(z) and Im(z) are the real and imaginary parts of z. Exponentiation is written by infix \: e.g. 3\2 = 3*3 = 9. The modulus (or absolute value) of z i |z|. The argument (or angle) of z is arg(z). 
+
+When applying functions, the brackets don't always have to be written: sin z = sin(z). Function application binds stronger than the operators. 
+
+For x, z, i, e, π, and ∞, juxtaposition with no space is multiplication, and binds stronger than anything else. There may be a decimal number before it too. 
+So as expected 2 + 3i = 2 + (3*i). You may also expect sin 2πi = sin(2πi) and e\πi = e\(πi) but could be surprised by 3e\πi = (3e)\(πi), not 3 * e\(πi).
 
 
 ### z -> f(z) mode
@@ -99,7 +104,7 @@ In cartography, the world sphere is mapped onto a sheet of paper by the reverse 
 
 The sin function maps vertical lines to confocal hyperbolae and horizontal lines to confocal ellipses. After seeing the picture on the f(z) window, the student can propose some theorems like these and prove (or disprove) them.
 
-The squaring function f(z) = z^2 maps the unit circle onto itself, but twice. Try drawing the unit circle by hand, not using the circle button, and observe how fast the image circle develops. After only half a revolution in the z World, the f(z) World circle will already be complete. With higher polynomials like f(z) = z^3 + z^2 + z + 1, simple curves can map onto curves with crossings.
+The squaring function f(z) = z\2 maps the unit circle onto itself, but twice. Try drawing the unit circle by hand, not using the circle button, and observe how fast the image circle develops. After only half a revolution in the z World, the f(z) World circle will already be complete. With higher polynomials like f(z) = z\3 + z\2 + z + 1, simple curves can map onto curves with crossings.
 
 The _Joukovsky_ aerofoil transformation has been used to make aeroplane wings. The function is f(z) = 0.5 * (z + 1/z). Map a circle of roughly radius 1, sitting near, but not quite centered on 0, to get an image that could be the section of an aeroplane wing.
 
@@ -110,8 +115,8 @@ The Riemann sphere is always useful to observe a neighbourhood of ∞, but there
 
 A _Möbius_ transformation is a function of the form f(z) = (az + b)/(cz + d) for complex numbers a,b,c,d. It may be rewritten as f(z) = a/d * z + b/d, if c = 0, or f(z) = -(ad -bc)/c * 1/(cz + d) + a/c, if c is not 0. _Möbius_ transformations map circles or straight lines onto circle or straight lines. On the sphere, a straight line is no more than a circle crossing ∞, so it's useful to consider them one concept.
 
-The exponential function f(z) = exp z is the inverse of the natural logarithm ln. It can be shown that exp z = e^z and therefore we have exp(x + iy) = exp x * exp(iy), where x and y are real numbers. This conforms to the polar form of a complex number z = r e^(theta i) where r is z's radius (modulus), and theta is its angle in radians. Therefore vertical lines go to circles around 0 and horizontal lines go to radii from 0 when mapped by exp. In particular, exp is periodic, the period is 2pi.
+The exponential function f(z) = exp z is the inverse of the natural logarithm ln. It can be shown that exp z = e\z and therefore we have exp(x + iy) = exp x * exp(iy), where x and y are real numbers. This conforms to the polar form of a complex number z = r * e\(theta i) where r is z's radius (modulus), and theta is its angle in radians. Therefore vertical lines go to circles around 0 and horizontal lines go to radii from 0 when mapped by exp. In particular, exp is periodic, the period is 2π.
 
-The natural logarithm of a complex number can be expressed in terms of the radius and argument. ln(r e^(theta i)) = ln r + theta i. This conforms to the Cartesian form x + iy of a complex number. Therefore circles around 0 map onto vertical lines and straight lines through 0 map onto horizontal lines.
+The natural logarithm of a complex number can be expressed in terms of the radius and argument. ln(r * e\(theta i)) = ln r + theta i. This conforms to the Cartesian form x + iy of a complex number. Therefore circles around 0 map onto vertical lines and straight lines through 0 map onto horizontal lines.
 
 These are just some ideas. As soon as you playfully realise that complex numbers needn't be thought of as complex entities, but simple points, their difficulty evaporates!
